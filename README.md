@@ -43,7 +43,6 @@ RegisterNumber: 26016105
 
 '''
 import os
-
 os.environ["OPENBLAS_NUM_THREADS"]="1"
 
 import numpy as np
@@ -58,11 +57,9 @@ print(U)
 ##5B)
 
 Developed by: Yuvethika V
-
 RegisterNumber: 26016105
 '''
 import os
-
 os.environ["OPENBLAS_NUM_THREADS"]="1"
 
 import numpy as np
