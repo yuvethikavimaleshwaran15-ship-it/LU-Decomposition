@@ -44,9 +44,7 @@ RegisterNumber: 26016105
 '''
 import os
 os.environ["OPENBLAS_NUM_THREADS"]="1"
-
 import numpy as np
-
 from scipy.linalg import lu
 
 A= np.array(eval(input()))
@@ -61,9 +59,7 @@ RegisterNumber: 26016105
 '''
 import os
 os.environ["OPENBLAS_NUM_THREADS"]="1"
-
 import numpy as np
-
 from scipy.linalg  import lu_factor , lu_solve
 
 a = np.array(eval(input()))
